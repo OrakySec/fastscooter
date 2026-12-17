@@ -338,7 +338,7 @@
                 <!-- Coluna Conteúdo & Ficha -->
                 <div class="product-details-content">
                     <div class="p-badge-eyebrow">
-                        <span>⚡ 100% ELÉTRICO • PRONTA ENTREGA</span>
+                        <span id="p-badge">⚡ 100% ELÉTRICO • PRONTA ENTREGA</span>
                     </div>
 
                     <h1 id="p-title" class="p-headline-title">CARREGANDO...</h1>
@@ -454,6 +454,58 @@
                 colors: [],
                 priceNum: 10599, // uso interno do rastreamento (não é exibido)
                 msg: "Olá! Gostaria de consultar o valor da Streetgo S17."
+            },
+            explorer: {
+                title: "ELLA EXPLORER",
+                img: "ella/bicicleta-eletrica-explorer-azul-aro-29.png",
+                gallery: ["ella/bicicleta-eletrica-explorer-azul-aro-29.png","ella/bicicleta-eletrica-explorer.png","ella/bicicleta-eletrica-explorer-azul.png"],
+                badge: "⚡ 100% ELÉTRICO • BATERIA MOURA",
+                desc: "A bicicleta elétrica da Moura feita para viver novos caminhos. Motor central Bafang com sensor de torque, bateria removível de íons de lítio, freios hidráulicos Shimano, rodas aro 29 e suspensão dianteira com trava para uma pedalada dinâmica e ativa.",
+                specs: [
+                    { label: "Motor", val: "Bafang M430 Central 350W (120 N.m)" },
+                    { label: "Bateria", val: "Moura removível 36V 20Ah Lítio" },
+                    { label: "Autonomia por Carga", val: "Até 80 km" },
+                    { label: "Assistência do Motor", val: "Até 32 km/h" },
+                    { label: "Assistência", val: "Sensor de torque, 5 modos + acelerador" },
+                    { label: "Tempo de Recarga", val: "Até 8 horas" },
+                    { label: "Rodas e Pneus", val: "Aro 29\" | Pneus 29x2.40" },
+                    { label: "Freios", val: "Disco hidráulico Shimano 160 mm" },
+                    { label: "Suspensão", val: "Suntour dianteira com trava" },
+                    { label: "Marchas", val: "8 velocidades Shimano Altus" },
+                    { label: "Painel", val: "LCD TFT colorido IPX7" },
+                    { label: "Capacidade de Carga", val: "Até 120 kg" },
+                    { label: "Peso", val: "26 kg" },
+                    { label: "Quadro", val: "Alumínio" }
+                ],
+                colors: ["Azul","Cinza"],
+                priceNum: 11990, // uso interno do rastreamento (não é exibido)
+                msg: "Olá! Gostaria de consultar o valor da Ella Explorer."
+            },
+            ride: {
+                title: "ELLA RIDE",
+                img: "ella/comfort-perfil-azul-bike-eletrica.png",
+                gallery: ["ella/comfort-perfil-azul-bike-eletrica.png","ella/bicicleta-eletrica-500w.png","ella/bicicleta-eletrica-fat-bike.png"],
+                badge: "⚡ 100% ELÉTRICO • BATERIA MOURA",
+                desc: "Desbrave todos os terrenos. A Ella Ride tem motor traseiro Bafang de 500W, bateria Moura removível, pneus fat 20x4.0, suspensão dianteira e traseira, freios hidráulicos Tektro e banco longo para até duas pessoas.",
+                specs: [
+                    { label: "Motor", val: "Bafang H550 Traseiro 500W (70 N.m)" },
+                    { label: "Bateria", val: "Moura removível 48V 20Ah Lítio" },
+                    { label: "Autonomia por Carga", val: "Até 80 km" },
+                    { label: "Assistência do Motor", val: "Até 32 km/h" },
+                    { label: "Assistência", val: "5 modos + acelerador" },
+                    { label: "Tempo de Recarga", val: "Até 8 horas" },
+                    { label: "Rodas e Pneus", val: "Aro 20\" | Pneus 20x4.0" },
+                    { label: "Freios", val: "Disco hidráulico Tektro 180 mm" },
+                    { label: "Suspensão", val: "Full (dianteira e traseira)" },
+                    { label: "Marchas", val: "8 velocidades Shimano Altus" },
+                    { label: "Painel", val: "TFT colorido IPX6" },
+                    { label: "Capacidade de Carga", val: "Até 150 kg" },
+                    { label: "Peso", val: "41 kg" },
+                    { label: "Quadro", val: "Alumínio" }
+                ],
+                colors: ["Azul","Cinza"],
+                priceNum: 11990, // uso interno do rastreamento (não é exibido)
+                msg: "Olá! Gostaria de consultar o valor da Ella Ride."
             }
         };
 
@@ -468,6 +520,8 @@
         document.getElementById('p-img').src = product.img;
         document.getElementById('p-img').alt = product.title;
         document.getElementById('p-desc').textContent = product.desc;
+
+        if (product.badge) document.getElementById('p-badge').textContent = product.badge;
 
         // Specs Matrix
         const specsContainer = document.getElementById('p-specs');

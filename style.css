@@ -1861,3 +1861,52 @@ img {
         grid-template-columns: 1fr;
     }
 }
+
+/* ===== Revenda Autorizada ===== */
+.authorized-section {
+    padding: 3.5rem 0;
+    background: #FFFFFF;
+    border-bottom: 1px solid var(--border-card);
+}
+.authorized-title {
+    font-family: var(--font-heading);
+    font-size: 1.7rem;
+    color: var(--text-hero);
+    margin: 0.4rem 0 1.8rem;
+}
+.authorized-logos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
+.authorized-logo {
+    width: 240px;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-card);
+    border-radius: var(--radius-md);
+}
+/* o arquivo da ELLA traz "ELLA | Moura": cada quadro recorta a sua metade */
+.authorized-logo-ella {
+    width: 140px;
+    height: 70px;
+    object-fit: cover;
+    object-position: left center;
+}
+.authorized-logo-moura {
+    width: 92px;
+    height: 70px;
+    object-fit: cover;
+    object-position: right center;
+}
+.authorized-wordmark {
+    font-family: var(--font-heading);
+    font-size: 2.1rem;
+    font-weight: 400;
+    letter-spacing: -1px;
+    color: var(--text-hero);
+}
