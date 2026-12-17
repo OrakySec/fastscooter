@@ -1,6 +1,7 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
+const { renderProduct } = require('./seo');
 
 const PORT = 3000;
 const PUBLIC_DIR = __dirname;
@@ -15,6 +16,8 @@ const MIME_TYPES = {
     '.jpeg': 'image/jpeg',
     '.svg': 'image/svg+xml',
     '.ico': 'image/x-icon',
+    '.webp': 'image/webp',
+    '.xml': 'application/xml; charset=UTF-8',
     '.txt': 'text/plain; charset=UTF-8'
 };
 
@@ -47,6 +50,11 @@ const server = http.createServer((req, res) => {
             'Content-Type': contentType,
             'Cache-Control': 'no-cache'
         });
+        // Página de produto sai do servidor já preenchida: robôs de IA não executam JavaScript
+        if (reqUrl === '/produto.html') {
+            const id = new URL(req.url, 'http://localhost').searchParams.get('id');
+            return res.end(renderProduct(data.toString('utf8'), id));
+        }
         res.end(data);
     });
 });

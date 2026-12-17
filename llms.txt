@@ -1,0 +1,112 @@
+# FastScooter
+
+> Loja de scooters e bicicletas elétricas em Boa Viagem, Recife/PE, com oficina própria e envio para todo o Brasil. Autorizada ELLA, Moura e Streetgo.
+
+## Loja
+- Endereço: Av. Conselheiro Aguiar, 4880 - Loja 37, Boa Viagem, Recife/PE, CEP 51021-020
+- WhatsApp e telefone: (81) 99635-6458 (https://api.whatsapp.com/send?phone=5581996356458)
+- E-mail: fasts.cootershop@gmail.com
+- Instagram: https://www.instagram.com/fastsscooter
+- CNPJ: 43.125.951/0001-08
+- Marcas autorizadas: ELLA, Moura e Streetgo
+- Serviços: venda de veículos elétricos, oficina própria, assistência técnica e peças
+- Preços: sob consulta pelo WhatsApp, com parcelamento em até 12x sem juros
+
+## Modelos
+
+### SCOOTER S15 1000W
+Página: https://fastscooter.com.br/produto.html?id=s15
+A S15 foi projetada para quem busca o ápice de autonomia e conforto urbano. Equipada com bateria de 60V 30Ah de alta densidade, visual imponente e torque instantâneo de 135 N.m, é a escolha ideal para percorrer distâncias maiores com tranquilidade e estilo.
+- Potência do Motor: 1000W Brushless
+- Bateria: 60V 30Ah Lítio
+- Velocidade Máxima: 32 km/h
+- Autonomia por Carga: Até 90 km
+- Torque Máximo: 135 N.m
+- Tempo de Recarga: Aprox. 6h10min
+
+### SCOOTER A5 1000W (2 LUGARES)
+Página: https://fastscooter.com.br/produto.html?id=a5
+Praticidade absoluta para o dia a dia! Bateria de lítio removível para você recarregar no apartamento ou no trabalho, assento duplo confortável para 2 passageiros (suporta até 180kg), sem exigência de CNH e sem emplacamento. Conta ainda com alarme integrado, baú sob o banco, saída USB e controle de cruzeiro.
+- Potência do Motor: 1000W | 60V
+- Bateria: Lítio Removível 24Ah
+- Capacidade de Carga: Até 180 kg (2 Pessoas)
+- Autonomia por Carga: Até 60 km
+- Regulamentação: Sem CNH e Sem Emplacamento
+- Tempo de Recarga: Aprox. 5 horas
+
+### SCOOTER IRUN G12
+Página: https://fastscooter.com.br/produto.html?id=g12
+A IRUN G12 une estética esportiva, cockpit moderno e excelente autonomia para o seu cotidiano. Seu chassi equilibrado aliado à bateria de 60V 30Ah oferece aceleração progressiva, freios seguros e uma condução prazerosa em qualquer trajeto urbano.
+- Potência do Motor: 1000W
+- Bateria: 60V 30Ah Lítio
+- Velocidade Máxima: 32 km/h
+- Autonomia por Carga: Até 90 km
+- Torque Máximo: 125 N.m
+- Tempo de Recarga: Aprox. 6h10min
+
+### STREETGO S17
+Página: https://fastscooter.com.br/produto.html?id=s17
+A Streetgo S17 une o visual de moto clássica com a praticidade de uma e-bike: pneus fat 20x4.0, suspensão Double Crown, freios hidráulicos Tektro de 4 pistões e câmbio Shimano de 7 velocidades. Painel LCD com 5 níveis de assistência, iluminação full LED e quadro de alumínio para encarar a cidade com estilo.
+- Motor: 750W | 1100W de pico (80 N.m)
+- Bateria: Lítio Samsung ou LG 48V 20Ah
+- Autonomia por Carga: Até 70 km
+- Velocidade Máxima: 32 km/h
+- Rodas e Pneus: Aro 20" | Pneus 20x4.0
+- Freios: Hidráulicos Tektro 4 pistões
+- Suspensão: Double Crown
+- Marchas: 7 velocidades Shimano
+- Painel: LCD + 5 níveis de assistência (configuração Ranger)
+- Iluminação: Full LED + DRL
+- Quadro: Alumínio
+- Garantia: 2 anos no quadro | 1 ano no produto total
+- Seguro: 1 ano grátis pelo fabricante
+
+### ELLA EXPLORER
+Página: https://fastscooter.com.br/produto.html?id=explorer
+A bicicleta elétrica da Moura feita para viver novos caminhos. Motor central Bafang com sensor de torque, bateria removível de íons de lítio, freios hidráulicos Shimano, rodas aro 29 e suspensão dianteira com trava para uma pedalada dinâmica e ativa.
+- Motor: Bafang M430 Central 350W (120 N.m)
+- Bateria: Moura removível 36V 20Ah Lítio
+- Autonomia por Carga: Até 80 km
+- Assistência do Motor: Até 32 km/h
+- Assistência: Sensor de torque, 5 modos + acelerador
+- Tempo de Recarga: Até 8 horas
+- Rodas e Pneus: Aro 29" | Pneus 29x2.40
+- Freios: Disco hidráulico Shimano 160 mm
+- Suspensão: Suntour dianteira com trava
+- Marchas: 8 velocidades Shimano Altus
+- Painel: LCD TFT colorido IPX7
+- Capacidade de Carga: Até 120 kg
+- Peso: 26 kg
+- Quadro: Alumínio
+
+### ELLA RIDE
+Página: https://fastscooter.com.br/produto.html?id=ride
+Desbrave todos os terrenos. A Ella Ride tem motor traseiro Bafang de 500W, bateria Moura removível, pneus fat 20x4.0, suspensão dianteira e traseira, freios hidráulicos Tektro e banco longo para até duas pessoas.
+- Motor: Bafang H550 Traseiro 500W (70 N.m)
+- Bateria: Moura removível 48V 20Ah Lítio
+- Autonomia por Carga: Até 80 km
+- Assistência do Motor: Até 32 km/h
+- Assistência: 5 modos + acelerador
+- Tempo de Recarga: Até 8 horas
+- Rodas e Pneus: Aro 20" | Pneus 20x4.0
+- Freios: Disco hidráulico Tektro 180 mm
+- Suspensão: Full (dianteira e traseira)
+- Marchas: 8 velocidades Shimano Altus
+- Painel: TFT colorido IPX6
+- Capacidade de Carga: Até 150 kg
+- Peso: 41 kg
+- Quadro: Alumínio
+
+## Perguntas frequentes
+
+### Preciso de CNH ou emplacamento para rodar?
+Modelos como a Scooter A5 e os patinetes elétricos enquadram-se na legislação brasileira como equipamentos de mobilidade individual autopropelidos, dispensando a necessidade de CNH (Carteira Nacional de Habilitação) e emplacamento para uso urbano.
+
+### Como é feita a recarga da bateria e qual o custo?
+A recarga é feita em qualquer tomada comum de 110V ou 220V com o carregador inteligente incluso. O custo médio de uma recarga completa varia entre R$ 0,90 e R$ 1,50 na tarifa residencial, proporcionando autonomia para dezenas de quilômetros.
+
+### Como funciona o envio para outros estados do Brasil?
+Trabalhamos com transportadoras com cobertura securitária integral. O veículo viaja em engradado reforçado e com rastreamento ativo até a sua porta, com suporte técnico disponível na entrega.
+
+### Qual a garantia e onde faço as revisões?
+Oferecemos garantia de fábrica cobrindo motor, módulo eletrônico e baterias de lítio. Você pode realizar suas manutenções preventivas em nossa oficina física em Boa Viagem (Recife/PE) ou solicitar peças de reposição enviadas no mesmo dia.
